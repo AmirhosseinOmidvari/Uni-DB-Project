@@ -595,12 +595,12 @@ furnished to do so, subject to the following conditions:
 ```
 
 ---
-
 ## 📞 Support & Contact
 
-- **Issues**: [GitHub Issues](https://github.com/AmirhosseinOmidvari/Uni-DB-Project/issues)
-- **Author**: Amirhossein Omidvari
-- **Email**: Contact via GitHub
+- 🐞 **Issues**: [GitHub Issues](https://github.com/AmirhosseinOmidvari/Uni-DB-Project/issues)  
+- 👨‍💻 **Author**: Amirhossein Omidvari  
+- 📧 **Email**: [amirhosein.omidvari83@gmail.com](mailto:amirhosein.omidvari83@gmail.com)  
+- 💬 **Telegram**: [@amirhossein_833](https://t.me/amirhossein_833)
 
 ---
 
@@ -616,7 +616,8 @@ furnished to do so, subject to the following conditions:
 
 ### ⭐ If you found this project helpful, please consider giving it a star!
 
-Made with ❤️ by [Amirhossein Omidvari](https://github.com/AmirhosseinOmidvari)
+Made with❤️
+by [Amirhossein Omidvari](https://github.com/AmirhosseinOmidvari)
 
 [Back to Top](#-unidb---university-database-management-system)
 
